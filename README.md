@@ -1,9 +1,8 @@
-# Achievements pack for larp-achievements
+# Icons for larp-achievements
 
-Optional names and icons for the [Achievements](https://github.com/Sumo1433/larp-achievements) mod.
-Languages: Russian, English, German, French, Chinese (Simplified).
+Optional achievement icons for the [Achievements](https://github.com/Sumo1433/larp-achievements) mod.
+The mod works without them and shows its emblem instead.
 
-Install: put the `achievements` folder into larp's `mods` folder, next to `Achievements.dll`,
-or run `get-pack.bat` from the mod's archive.
+Install: run `get-icons.bat` from larp's `mods` folder, or copy the `icons` folder into `mods\achievements` by hand.
 
-See `achievements/CREDITS.txt` for sources. Unofficial, not affiliated with Rockstar Games or Take-Two.
+The icons are Rockstar Games artwork and belong to their rights holders. This repository is unofficial and not affiliated with Rockstar Games or Take-Two.
